@@ -1,0 +1,7 @@
+enum EvaluationKindEnum{
+    regular
+    preVacation
+    postVacation
+    preEmployment
+    other
+}

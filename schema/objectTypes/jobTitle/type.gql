@@ -1,0 +1,21 @@
+type JobTitle {
+    """
+    -type ID
+    """
+    _id:ID
+    name:String
+    """
+    -type ID
+    """
+    workCenter:WorkCenter!
+}
+type EdgeJobTitle {
+    """
+    -bsonOmmit
+    """
+    edges: [JobTitle]
+    """
+    -bsonOmmit
+    """
+    pageInfo: PageInfo
+}

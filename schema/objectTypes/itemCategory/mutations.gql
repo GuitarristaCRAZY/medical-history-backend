@@ -1,0 +1,10 @@
+extend type Mutation {
+    """
+    -auth medic
+    """
+    createItemCategory(input: CreateItemCategoryInput!): ItemCategory
+    """
+    -auth medic
+    """
+    updateItemCategory(input: UpdateItemCategoryInput!): ItemCategory
+}

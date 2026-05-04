@@ -1,0 +1,11 @@
+enum RoleEnum{
+    admin
+    medic
+    user
+}
+
+enum GenderEnum{
+    male
+    female
+    other
+}

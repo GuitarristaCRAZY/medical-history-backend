@@ -1,0 +1,14 @@
+extend type Mutation {
+    """
+    -auth admin, medic
+    """
+    createWorkCenter(input: CreateWorkCenterInput!): WorkCenter
+    """
+    -auth admin, medic 
+    """
+    updateWorkCenter(input: UpdateWorkCenterInput!): WorkCenter
+    """
+    -auth admin, medic
+    """
+    deleteWorkCenter(input: ID!): WorkCenter
+}

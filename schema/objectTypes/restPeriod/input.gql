@@ -1,0 +1,25 @@
+input CreateRestPeriodInput {
+  issuingOrganization: String!
+  issuingDoctor: ID
+  productionDate: DateTime!
+  startDate: DateTime!
+  endDate: DateTime!
+  reinstatementDate: DateTime!
+  kind: MedicalRestKindEnum!
+  isExternal: Boolean!
+  isMedicalRest: Boolean!
+  vacationPeriods: [assignVacationPeriodsInput]
+}
+
+input UpdateRestPeriodInput {
+  issuingOrganization: String!
+  issuingDoctor: ID
+  productionDate: DateTime!
+  startDate: DateTime!
+  endDate: DateTime!
+  reinstatementDate: DateTime!
+  kind: MedicalRestKindEnum!
+  isExternal: Boolean!
+  isMedicalRest: Boolean!
+  vacationPeriods: [assignVacationPeriodsInput]
+}

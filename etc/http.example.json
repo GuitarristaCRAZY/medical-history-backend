@@ -1,0 +1,91 @@
+{
+    "httpPort":  "8080",
+    "httpsPort": "8443",
+    "cookieName":"MEDICAL_HISTORY",
+    "sessionPath": "/var/tmp/medical_history",
+    "sessionMaxLifetime": 63072000,
+    "sessionProvider": "file",
+    "server": [
+        {
+            "host": "localhost",
+            "cert": "etc/http/certs/localhost/cert.pem",
+            "key":  "etc/http/certs/localhost/key.pem",
+            "letsEncrypt": false,
+            "redirectToHttps": false,
+            "enableHttps": true,
+            "path":[
+                {
+                    "mode":"gql",
+                    "endpoint":"/"
+                },
+                {
+                    "mode":"file",
+                    "endpoint":"/files/",
+                    "path":"."
+                },
+                {
+                    "mode":"websocket",
+                    "endpoint":"/ws"
+                },
+                {
+                    "mode":"rest",
+                    "endpoint":"/generate"
+                }
+            ]
+        },
+        
+        {
+            "host": "www.yourdomain.com",
+            "cert":"etc/certs/yourdomain.com/cert.pem",
+            "key":"etc/certs/yourdomain.com/key.pem",
+            "redirectToHttps": false,
+            "enableHttps": false,
+            "path":[
+                {
+                    "mode":"file",
+                    "endpoint":"/",
+                    "rewrite":true,
+                    "RewriteTo":"/index.html",
+                    "fileDefault":"index.html",
+                    "path":"htdocs/system"
+                }
+            ]
+        },
+        {
+            "host": "*.yourdomain.com",
+            "reject":["api.yourdomain.com","www.yourdomain.com"],
+            "cert":"etc/certs/yourdomain.com/cert.pem",
+            "key":"etc/certs/yourdomain.com/key.pem",
+            "redirectToHttps": false,
+            "enableHttps": false,
+            "path":[
+                {
+                    "mode":"file",
+                    "endpoint":"/system",
+                    "rewrite":true,
+                    "rewriteTo":"/system/index.html",
+                    "fileDefault":"index.html",
+                    "path":"htdocs"
+                },
+                {
+                    "mode":"file",
+                    "endpoint":"/",
+                    "redirect":{
+                        "from":"/",
+                        "to":"/home"
+                    },
+                    "fileDefault":"index.html",
+                    "path":"htdocs/system"
+                },
+                {
+                    "mode":"file",
+                    "endpoint":"/home",
+                    "rewrite":true,
+                    "rewriteTo":"/home/index.html",
+                    "fileDefault":"index.html",
+                    "path":"htdocs"
+                }
+            ]
+        }
+    ]
+}

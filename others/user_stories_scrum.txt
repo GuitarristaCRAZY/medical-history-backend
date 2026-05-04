@@ -1,0 +1,65 @@
+Historias de Usuario Propuesta (Basadas en SCRUM)
+====================================
+
+Prioridades:
+1. MVP (Producto Mínimo Viable)
+2. Funcionalidades Clave
+3. Funcionalidades Avanzadas/Opcionales
+
+------------------------------------------------------------
+* Tipo: Usuario
+------------------------------------------------------------
+    * [MVP] Como administrador, quiero crear un nuevo usuario para poder registrar otros admin, medicos o usuarios comunes en el sistema.
+    * [MVP] Como usuario, quiero iniciar sesión para acceder a mi información personal.
+    * [MVP] Como administrador, quiero actualizar la información de un usuario para mantener los registros actualizados.
+    * [Clave] Como administrador, quiero asignar roles (admin, médico, usuario) a los usuarios.
+    * [Clave] Como administrador, quiero actualizar la información de un médico.
+    * [Clave] Como médico, quiero actualizar la información de un usuario común para mantener sus datos personales actualizados.
+
+------------------------------------------------------------
+* Tipo: HistorialMédico
+------------------------------------------------------------
+    * [MVP] Como médico, quiero crear un historial médico para un usuario para registrar su historia clínica.
+    * [Clave] Como médico, quiero actualizar el historial médico de un usuario con nueva información.
+
+------------------------------------------------------------
+* Tipo: EvaluaciónMédica
+------------------------------------------------------------
+    * [MVP] Como médico, quiero crear una evaluación médica para un paciente para documentar su estado de salud.
+    * [Clave] Como médico, quiero ver todas las evaluaciones de un paciente.
+    * [Clave] Como médico, quiero actualizar una evaluación existente.
+    
+------------------------------------------------------------
+* Tipo: PeriodoDeReposo
+------------------------------------------------------------
+    * [Clave] Como médico, quiero emitir un periodo de reposo para un paciente dada una evaluación, validando que el usuario no tenga un reposo activo antes de registrar uno nuevo.
+    * [Clave] Como médico, quiero poder consultar reposos
+------------------------------------------------------------
+* Tipo: CargoLaboral & CentroDeTrabajo
+------------------------------------------------------------
+    * [Clave] Como administrador o médico, quiero asignar un cargo laboral y centro de trabajo a un usuario.
+    * [Avanzado] Como administrador o médico, quiero gestionar (crear/actualizar/eliminar) cargos laborales y centros de trabajo.
+
+------------------------------------------------------------
+* Tipo: Ítem & CategoríaDeÍtem
+------------------------------------------------------------
+    * [Clave] Como administrador o médico, quiero gestionar ítems y categorías de ítems para el inventario.
+    * [Clave] Como administrador o médico, quiero ver los ítems disponibles y sus categorías.
+
+------------------------------------------------------------
+* Tipo: Stock & MovimientoDeStock
+------------------------------------------------------------
+    * [Clave] Como administrador o médico, quiero llevar el control de los niveles de stock de los ítems.
+    * [Clave] Como administrador o médico, quiero registrar movimientos de stock (entrada/salida) para el control de inventario.
+    * [Avanzado] Como administrador o médico, quiero ver detalles de movimientos y conceptos para auditoría.
+
+------------------------------------------------------------
+* General
+------------------------------------------------------------
+    * [MVP] Como usuario, quiero recibir mensajes de error claros cuando una operación falle.
+------------------------------------------------------------
+
+Leyenda:
+[MVP] = Producto Mínimo Viable
+[Clave] = Funcionalidad Clave
+[Avanzado] = Funcionalidad Avanzada/Opcional

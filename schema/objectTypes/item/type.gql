@@ -1,0 +1,22 @@
+type Item {
+  """
+  -type ID
+  """
+  _id: ID!
+  name: String!
+  """
+  -type ID
+  """
+  itemCategory: ItemCategory!
+  quantity: Float!
+}
+type EdgeItem {
+  """
+  -bsonOmmit
+  """
+  edges: [Item]
+  """
+  -bsonOmmit
+  """
+  pageInfo: PageInfo
+}

@@ -1,0 +1,6 @@
+type Logged {
+    """
+    -bsonOmmit
+    """
+    user: User
+}

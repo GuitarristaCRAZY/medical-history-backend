@@ -1,0 +1,13 @@
+# Ignorar archivo de configuración con credenciales reales
+testing_config.json
+
+# Ignorar binarios compilados
+test_runner
+main
+*.exe
+examples/with_config/with_config
+examples/with_config/main
+
+# Ignorar resultados de tests
+test_results.json
+test_report_*.json

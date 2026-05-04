@@ -1,0 +1,10 @@
+extend type Mutation {
+    """
+    -auth admin, organizer
+    """
+    upload(input: uploadInput): Upload!
+    """
+    -auth admin, organizer
+    """
+    cancelUpload(input: checkUploadInput): Upload
+}

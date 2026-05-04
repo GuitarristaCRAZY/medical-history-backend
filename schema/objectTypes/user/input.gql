@@ -1,0 +1,73 @@
+input CreateUserInput {
+  firstName: Name!
+  lastName: Name!
+  documentID: String!
+  email: Email!
+  address: String!
+  cellPhone: CellPhone!
+  password: String!
+  birthDate: DateTime!
+  healthRegistration: String
+  gender: GenderEnum!
+  medicalRecord: CreateMedicalRecordInput!
+  jobTitleID: ID
+  jobTitleStartDate: DateTime
+  isExternalMedic: Boolean
+}
+
+input UpdateUserInput {
+  """
+  -type ID
+  """
+  _id: ID!
+  firstName: Name
+  lastName: Name
+  documentID: String
+  address: String
+  cellPhone: CellPhone
+  birthDate: DateTime
+  healthRegistration: String
+  gender: GenderEnum
+  medicalRecord: UpdateMedicalRecordInput
+  """
+  -type ID
+  """
+  jobTitleID: ID
+  jobTitleStartDate: DateTime
+  isExternalMedic: Boolean
+}
+
+input ChangeUserActiveStatusInput {
+  """
+  -type ID
+  """
+  _id: ID!
+  isActive: Boolean!
+}
+
+input UnlockBlockedUserInput {
+  """
+  -type ID
+  """
+  _id: ID!
+  adminPassword: String!
+}
+
+input ManagePermissionsInput {
+  """
+  -type ID
+  """
+  _id: ID!
+  permissions: [TypeAccessInput!]!
+}
+
+input TypeAccessInput {
+  name: String!
+  operations: [String!]!
+}
+
+input ResetPasswordInput {
+  newPassword: String!
+  email: Email!
+  adminPassword: String!
+}

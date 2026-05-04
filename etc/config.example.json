@@ -1,0 +1,27 @@
+{
+    "httpConfigFile":"etc/http.json",
+    "dbConfigFile":"etc/db.json",
+    "systemlog":"etc/error.log",
+    "accesslog":"etc/access.log",
+    "adminConfig": {
+        "firstName": "Admin",
+        "lastName": "System",
+        "documentID": "admin123",
+        "password": "admin123",
+        "cellPhone": "0000000000",
+        "email": "admin@system.com",
+        "address": "System Address",
+        "birthDate": 631152000,
+        "role": "admin",
+        "gender": "male",
+        "medicalRecord": {
+            "personalMedicalHistory": "",
+            "familyMedicalHistory": "",
+            "recordStartDate": 631152000
+        },
+        "isActive": true,
+        "isBlocked": false,
+        "isExternalMedic": false,
+        "loginFailures": 0
+    }
+}

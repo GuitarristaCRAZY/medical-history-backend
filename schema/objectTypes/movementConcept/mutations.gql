@@ -1,0 +1,10 @@
+extend type Mutation {
+    """
+    -auth medic
+    """
+    createMovementConcept(input: CreateMovementConceptInput!): MovementConcept
+    """
+    -auth medic
+    """
+    updateMovementConcept(input: UpdateMovementConceptInput!): MovementConcept
+}

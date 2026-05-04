@@ -1,0 +1,31 @@
+type ReportData {
+  """
+  Contenido del CSV en formato base64
+  """
+  content: String!
+  
+  """
+  Nombre del archivo sugerido
+  """
+  filename: String!
+  
+  """
+  Tipo MIME del archivo
+  """
+  mimeType: String!
+  
+  """
+  Tamaño en bytes
+  """
+  size: Int!
+  
+  """
+  Número de registros incluidos en el reporte
+  """
+  recordCount: Int!
+  
+  """
+  Indica si se usó archivo temporal (reporte > 10MB)
+  """
+  spilled: Boolean!
+}

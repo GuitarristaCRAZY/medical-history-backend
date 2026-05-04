@@ -1,0 +1,4 @@
+input CreateMovementDetailInput {
+  item: ID!
+  quantity: Float!
+}

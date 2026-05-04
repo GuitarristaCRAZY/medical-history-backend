@@ -1,0 +1,14 @@
+extend type Mutation {
+    """
+    -auth admin, medic
+    """
+    createJobTitle(input: CreateJobTitleInput!): JobTitle
+    """
+    -auth admin, medic
+    """
+    updateJobTitle(input: UpdateJobTitleInput!): JobTitle
+    """
+    -auth admin, medic
+    """
+    deleteJobTitle(input: ID!): JobTitle
+}

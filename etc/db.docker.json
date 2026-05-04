@@ -1,0 +1,7 @@
+{
+    "host": "mongodb",
+    "port": "27017",
+    "user": "",
+    "pass": "",
+    "db": "medical_history_db"
+}

@@ -1,0 +1,15 @@
+input VerifyCode{
+    cellPhone: CellPhone!
+    ##email: Email!
+    submittedCode: String!
+    ##isEmailVerification: Boolean
+    isCellPhoneVerification: Boolean
+}
+
+
+input SendVerificationCode {
+    cellPhone: CellPhone!
+    ##email: Email! 
+    isResetPassword: Boolean!
+}
+

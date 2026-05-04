@@ -1,0 +1,18 @@
+extend type Mutation {
+  """
+  -auth medic
+  """
+  createMedicalEvaluation(
+    input: CreateMedicalEvaluationInput!
+  ): MedicalEvaluation
+  """
+  -auth medic
+  """
+  updateMedicalEvaluation(
+    input: UpdateMedicalEvaluationInput!
+  ): MedicalEvaluation
+  """
+  -auth medic
+  """
+  deleteMedicalEvaluation(input: ID!): MedicalEvaluation
+}

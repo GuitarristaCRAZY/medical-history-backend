@@ -1,0 +1,27 @@
+type TypeAccess {
+    # """
+    # -type ID
+    # """
+    # //_id: ID
+    name: String!
+    operations: [String!]!
+    """
+    -created
+    """
+    created: DateTime
+    """
+    -updated
+    """
+    updated: DateTime
+}
+
+type EdgeTypeAccess {
+    """
+    -bsonOmit
+    """
+    edges: [TypeAccess]
+    """
+    -bsonOmit
+    """
+    pageInfo: PageInfo!
+}

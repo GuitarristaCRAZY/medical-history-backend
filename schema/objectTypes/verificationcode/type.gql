@@ -1,0 +1,4 @@
+type VerificationCode{
+    user: User
+    isCheck: Boolean
+}

@@ -1,0 +1,19 @@
+input CreateJobTitleInput {
+    name:String
+    """
+    -type ID
+    """
+    workCenterID: ID!
+}
+
+input UpdateJobTitleInput {
+    """
+    -type ID
+    """
+    _id: ID!
+    name:String
+    """
+    -type ID
+    """
+    workCenterID: ID!
+}

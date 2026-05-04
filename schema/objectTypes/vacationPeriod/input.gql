@@ -1,0 +1,4 @@
+input assignVacationPeriodsInput {
+    initialYear: Int!
+    finishYear: Int!
+}

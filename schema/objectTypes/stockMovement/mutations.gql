@@ -1,0 +1,10 @@
+extend type Mutation {
+    """
+    -auth medic
+    """
+    createStockMovement(input: CreateStockMovementInput!): StockMovement
+    """
+    -auth medic
+    """
+    cancelStockMovement(input: ID!): StockMovement
+}

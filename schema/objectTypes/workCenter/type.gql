@@ -1,0 +1,15 @@
+type WorkCenter {
+    _id:ID!
+    name:String!
+}
+
+type EdgeWorkCenter {
+    """
+    -bsonOmmit
+    """
+    edges: [WorkCenter]
+    """
+    -bsonOmmit
+    """
+    pageInfo: PageInfo
+}

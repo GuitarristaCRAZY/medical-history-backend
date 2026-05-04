@@ -1,0 +1,17 @@
+type ItemCategory {
+    """
+    -type ID
+    """
+    _id:ID!
+    name:String
+}
+type EdgeItemCategory {
+    """
+    -bsonOmmit
+    """
+    edges: [ItemCategory]
+    """
+    -bsonOmmit
+    """
+    pageInfo: PageInfo
+}

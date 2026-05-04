@@ -1,0 +1,13 @@
+{
+  "endpoint": "http://localhost:8080/",
+  "timeout": 30,
+  "verbose": true,
+  "login": {
+    "email": "admin@example.com",
+    "password": "changeme"
+  },
+  "testData": {
+    "patientId": "507f1f77bcf86cd799439011",
+    "doctorId": "507f1f77bcf86cd799439022"
+  }
+}

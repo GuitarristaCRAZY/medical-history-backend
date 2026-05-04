@@ -1,0 +1,5 @@
+type MedicalRecord {
+    recordStartDate: DateTime
+    familyMedicalHistory: String
+    personalMedicalHistory: String
+}

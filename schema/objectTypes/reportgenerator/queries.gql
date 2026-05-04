@@ -1,0 +1,14 @@
+extend type Query {
+  """
+  Genera un reporte CSV del modelo especificado.
+  Si no se especifica paginación, retorna todos los registros.
+  Para reportes grandes (>10MB), se usa archivo temporal automáticamente.
+  
+  -auth admin, medic
+  """
+  generateReport(
+    model: String!
+    pageSize: Int
+    pagesRange: PagesRange
+  ): ReportData!
+}

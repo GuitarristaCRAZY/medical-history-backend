@@ -1,0 +1,60 @@
+# Binarios compilados
+medical_history_backend
+medical_history_go_backend
+test_runner
+tests
+with_config
+
+# Logs
+*.log
+etc/*.log
+
+# Archivos de configuración sensibles (se montan como volúmenes)
+# etc/config.json
+# etc/db.json
+# etc/http.json
+
+# Git
+.git
+.gitignore
+
+# IDE
+.vscode
+.idea
+
+# Temporales
+*.tmp
+*.swp
+*.swo
+*~
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Documentación
+*.md
+!README.md
+
+# Scripts de servicio systemd (no necesarios en Docker)
+*.service
+install-service.sh
+uninstall-service.sh
+
+# Archivos de testing
+testing/
+test_cases_medical_evaluation.md
+user_stories_scrum.txt
+users.csv
+
+# Vendor (se descarga con go mod download)
+vendor/
+
+# Generated
+generated/
+
+# Docker
+.dockerignore
+docker-compose.yml
+.env
+.env.example

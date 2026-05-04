@@ -1,0 +1,13 @@
+extend type Mutation {
+    """
+    -auth medic
+    """
+
+    createItem(input: CreateItemInput!): Item
+    
+    """
+    -auth medic
+    """
+
+    updateItem(input: UpdateItemInput!): Item
+}

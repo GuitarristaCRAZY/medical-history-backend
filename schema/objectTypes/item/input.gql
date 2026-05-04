@@ -1,0 +1,10 @@
+input CreateItemInput {
+    name:String!
+    itemCategory:ID!
+}
+
+input UpdateItemInput {
+    _id:ID!
+    name:String!
+    itemCategory:ID
+}

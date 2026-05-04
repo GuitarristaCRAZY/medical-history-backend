@@ -1,0 +1,57 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.out
+
+# Dependency directories (uncomment if using go modules)
+vendor/
+
+# Go workspace file
+go.work
+
+# Configuration files (copy from .example files)
+etc/config.json
+etc/db.json
+etc/http.json
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# TLS certs (local dev)
+*.pem
+*.key
+
+# Log files
+etc/*.log
+
+# Debug binaries
+__debug_bin*
+
+# Testing files
+testing_config.json
+testing/test_report_*.json
+
+# Generated files
+generated/
+generate/*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+# Planning and documentation (internal use only)
+planning/

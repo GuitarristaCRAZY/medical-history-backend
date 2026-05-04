@@ -1,0 +1,4 @@
+input PagesRange {
+  startPage: Int!
+  endPage: Int!
+}

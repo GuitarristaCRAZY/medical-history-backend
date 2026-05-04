@@ -1,0 +1,40 @@
+type StockMovement {
+  """
+  -type ID
+  """
+  _id: ID!
+  movementNumber: Int!
+  """
+  -type ID
+  """
+  movementConcept: MovementConcept!
+  """
+  -type [ID]
+  """
+  details: [MovementDetail!]!
+  kind: MovementKindEnum!
+  wasCanceled: Boolean
+  """
+  -type ID
+  """
+  user: User!
+  """
+  -created
+  """
+  created: DateTime
+  """
+  -updated
+  """
+  updated: DateTime
+}
+
+type EdgeStockMovement {
+  """
+  -bsonOmmit
+  """
+  edges: [StockMovement]
+  """
+  -bsonOmmit
+  """
+  pageInfo: PageInfo
+}

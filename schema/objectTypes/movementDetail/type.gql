@@ -1,0 +1,22 @@
+type MovementDetail {
+    """
+    -type ID
+    """
+    _id:ID!
+    movementNumber: Int!
+    """
+    -type ID
+    """
+    item:Item!
+    quantity:Float!
+}
+type EdgeMovementDetail {
+    """
+    -bsonOmmit
+    """
+    edges: [MovementDetail]
+    """
+    -bsonOmmit
+    """
+    pageInfo: PageInfo
+}

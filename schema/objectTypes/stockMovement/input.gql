@@ -1,0 +1,8 @@
+input CreateStockMovementInput {
+  """
+  -type ID
+  """
+  movementConcept: ID!
+  details: [CreateMovementDetailInput!]!
+  kind: MovementKindEnum!
+}

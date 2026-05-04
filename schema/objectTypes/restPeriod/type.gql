@@ -1,0 +1,30 @@
+type RestPeriod {
+    """
+    -type ID
+    """
+    _id:ID!
+    issuingOrganization:String!
+    """
+    -type ID
+    """
+    issuingDoctor:User!
+    productionDate:DateTime!
+    startDate:DateTime!
+    endDate:DateTime!
+    reinstatementDate:DateTime!
+    kind:MedicalRestKindEnum!
+    isExternal:Boolean!
+    isMedicalRest:Boolean
+    vacationPeriods:[VacationPeriod]!
+}
+
+type EdgeRestPeriod {
+    """
+    -bsonOmmit
+    """
+    edges: [RestPeriod]
+    """
+    -bsonOmmit
+    """
+    pageInfo: PageInfo
+}

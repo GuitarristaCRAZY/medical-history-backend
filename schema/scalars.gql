@@ -1,0 +1,48 @@
+"""
+-type String
+"""
+scalar URL
+"""
+-type Float
+"""
+scalar Latitude
+"""
+-type Float
+"""
+scalar Longitude
+"""
+-type Int
+"""
+scalar Date
+"""
+-type Int
+"""
+scalar Birthday
+"""
+-type Int
+"""
+scalar DateTime
+"""
+-type Int
+"""
+scalar Age
+"""
+-type String
+"""
+scalar Name
+"""
+-type String
+"""
+scalar Description
+"""
+-type String
+"""
+scalar Email
+"""
+-type String
+"""
+scalar GeoAddress
+"""
+-type String
+"""
+scalar CellPhone

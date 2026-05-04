@@ -1,0 +1,11 @@
+input CreateMedicalRecordInput {
+  recordStartDate: DateTime
+  familyMedicalHistory: String
+  personalMedicalHistory: String
+}
+
+input UpdateMedicalRecordInput {
+  recordStartDate: DateTime
+  familyMedicalHistory: String
+  personalMedicalHistory: String
+}

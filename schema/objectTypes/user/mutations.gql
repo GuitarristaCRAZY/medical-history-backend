@@ -1,0 +1,23 @@
+extend type Mutation {
+    """
+    -auth admin, medic
+    """
+    createUser(input: CreateUserInput!): User
+    """
+    -auth admin, medic
+    """
+    updateUser(input: UpdateUserInput!): User
+    """
+    -auth admin
+    """
+    changeUserActiveStatus(input: ChangeUserActiveStatusInput!): User
+    """
+    -auth admin
+    """
+    unlockBlockedUser(input: UnlockBlockedUserInput!): User
+    """
+    -auth admin
+    """
+    managePermissions(input: ManagePermissionsInput!): User
+    resetPassword(input: ResetPasswordInput!): User
+}

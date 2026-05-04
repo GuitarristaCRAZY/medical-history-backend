@@ -1,0 +1,46 @@
+type User {
+  """
+  -type ID
+  """
+  _id: ID!
+  firstName: String
+  lastName: String
+  documentID: String!
+  cellPhone: String!
+  email: Email!
+  address: String
+  birthDate: DateTime
+  healthRegistration: String
+  role: RoleEnum
+  gender: GenderEnum
+  medicalRecord: MedicalRecord!
+  """
+  -type ID
+  """
+  jobTitle: JobTitle!
+  jobTitleStartDate: DateTime!
+  isActive: Boolean
+  isBlocked: Boolean
+  isExternalMedic: Boolean
+  loginFailures: Int
+  permissions: [TypeAccess!]!
+  """
+  -created
+  """
+  created: DateTime
+  """
+  -updated
+  """
+  updated: DateTime
+}
+
+type EdgeUser {
+  """
+  -bsonOmmit
+  """
+  edges: [User]
+  """
+  -bsonOmmit
+  """
+  pageInfo: PageInfo
+}

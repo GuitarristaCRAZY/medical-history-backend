@@ -1,0 +1,43 @@
+type MedicalEvaluation {
+    """
+    -type ID
+    """
+    _id:ID
+    """
+    -type ID
+    """
+    patient:User!
+    consultationReason:String
+    """
+    real patient illness described by the medic
+    """
+    currentIllness:String
+    physicalExamination:PhysicalExamination!
+    diagnostic:String
+    medicalTreatment:String
+    """
+    -type ID
+    """
+    treatingDoctor:User!
+    """
+    -type ID
+    """
+    restPeriod:RestPeriod
+    """
+    -type ID
+    """
+    delivery:StockMovement
+    kind:EvaluationKindEnum!
+    productionDate: DateTime
+}
+
+type EdgeMedicalEvaluation {
+    """
+    -bsonOmmit
+    """
+    edges: [MedicalEvaluation]
+    """
+    -bsonOmmit
+    """
+    pageInfo: PageInfo
+}

@@ -1,0 +1,25 @@
+input CreatePhysicalExaminationInput {
+    general:String
+    """
+    real patient illness described by the medic
+    """
+    skin:String
+    earNoseThroat:String
+    cardiopulmonary:String
+    abdomen:String
+    neurological:String
+    psychiatric:String
+}
+
+input UpdatePhysicalExaminationInput {
+    general:String
+    """
+    real patient illness described by the medic
+    """
+    skin:String
+    earNoseThroat:String
+    cardiopulmonary:String
+    abdomen:String
+    neurological:String
+    psychiatric:String
+}

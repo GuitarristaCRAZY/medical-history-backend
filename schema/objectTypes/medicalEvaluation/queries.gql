@@ -1,0 +1,6 @@
+extend type Query {
+    """
+    -auth medic
+    """
+    getMedicalEvaluations: EdgeMedicalEvaluation
+}

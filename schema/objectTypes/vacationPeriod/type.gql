@@ -1,0 +1,4 @@
+type VacationPeriod {
+    initialYear:Int
+    finishYear:Int
+}

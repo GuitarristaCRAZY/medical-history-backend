@@ -1,0 +1,6 @@
+extend type Query {
+    """
+    -auth admin, organizer
+    """
+    checkFileSize(input: checkUploadInput): Upload!
+}

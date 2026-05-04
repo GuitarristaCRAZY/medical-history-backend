@@ -1,0 +1,4 @@
+extend type Query {
+    login(input: LoginInput!): Logged
+    logout: Logged
+}

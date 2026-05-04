@@ -1,0 +1,22 @@
+type Stock {
+    """
+    -type ID
+    """
+    _id: ID!
+    """
+    -type ID
+    """
+    item:Item!
+    quantity:Float!
+}
+
+type EdgeStock {
+    """
+    -bsonOmmit
+    """
+    edges: [Stock]
+    """
+    -bsonOmmit
+    """
+    pageInfo: PageInfo
+}

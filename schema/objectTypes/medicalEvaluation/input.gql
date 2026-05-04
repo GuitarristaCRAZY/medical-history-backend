@@ -1,0 +1,28 @@
+input CreateMedicalEvaluationInput {
+  patient: ID!
+  consultationReason: String
+  """
+  Real patient illness described by the medic
+  """
+  currentIllness: String
+  physicalExamination: CreatePhysicalExaminationInput!
+  diagnostic: String
+  medicalTreatment: String
+  restPeriod: CreateRestPeriodInput
+  kind: EvaluationKindEnum!
+  productionDate: DateTime!
+}
+
+input UpdateMedicalEvaluationInput {
+  patient: ID!
+  consultationReason: String
+  """
+  Real patient illness described by the medic
+  """
+  currentIllness: String
+  physicalExamination: UpdatePhysicalExaminationInput!
+  diagnostic: String
+  medicalTreatment: String
+  restPeriod: UpdateRestPeriodInput
+  kind: EvaluationKindEnum!
+}

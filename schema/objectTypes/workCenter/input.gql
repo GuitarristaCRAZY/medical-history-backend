@@ -1,0 +1,11 @@
+input CreateWorkCenterInput {
+    name:String!
+}
+
+input UpdateWorkCenterInput {
+    """
+    -type ID
+    """
+    _id: ID!
+    name:String!
+}

@@ -1,0 +1,17 @@
+type MovementConcept {
+    """
+    -type ID
+    """
+    _id:ID!
+    name:String!
+}
+type EdgeMovementConcept {
+    """
+    -bsonOmmit
+    """
+    edges: [MovementConcept]
+    """
+    -bsonOmmit
+    """
+    pageInfo: PageInfo
+}
